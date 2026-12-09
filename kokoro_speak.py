@@ -2,10 +2,11 @@
 
 Usage: kokoro_speak.py [--ja-voice V] [--vi-model M] INPUT_TEXT_FILE OUTPUT_WAV [VOICE] [SPEED]
 
-Managed by omarchy-toolbox asi/setup-hermes-server.yml; on the laptop,
-asi/setup-hermes-voice.yml installs it next to files/hermes-voice/tts_server.py,
-which imports it. Model files sit next to this script. A reply is split into
-runs by language and each run is spoken by the engine that knows it:
+Lives in the tts-service repository next to tts_server.py, which imports it.
+Deployed by omarchy-toolbox asi/setup-hermes-server.yml on the VM and, on the
+laptop, by asi/setup-hermes-voice.yml next to tts_server.py. Model files sit
+next to this script. A reply is split into runs by language and each run is
+spoken by the engine that knows it:
 
 - English: Kokoro (kokoro-onnx), VOICE (default af_heart)
 - Japanese (kana or kanji): Kokoro with a Japanese voice, phonemes from
