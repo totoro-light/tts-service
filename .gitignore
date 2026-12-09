@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# model files live next to the scripts where they are deployed, never in git
+*.onnx
+*.onnx.json
+*.bin
+hf/
